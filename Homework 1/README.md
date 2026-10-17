@@ -14,7 +14,7 @@ Această temă acoperă noțiunile de bază ale circuitelor electrice, utilizân
 ## 1. Series Circuit (5 V DC)
 
 ### Schema Circuitului
-![Series Circuit 5V DC](images/SC_5VDC_printscreen.png)
+<img src="images/SC_5VDC_printscreen.png" alt="Series Circuit 5V DC" width="35%">
 
 ### Descriere și Implementare
 În această etapă, am proiectat și realizat un circuit în serie alimentat de la o sursă de tensiune continuă de 5V:
@@ -29,7 +29,8 @@ Pentru validarea circuitului, am efectuat următoarele determinări:
 3. **Puterea disipată:** Calculul puterii disipate pe fiecare rezistență (P = I² · R).
 4. **Verificarea Legii a II-a a lui Kirchhoff (KVL):** Verificarea relației U_Sursa = U_R1 + U_R2 + U_LED.
 
-![Calcule și Verificare KVL](images/SC_5VDC_photo.jpeg)
+<img src="images/SC_5VDC_photo.jpeg" alt="Calcule și Verificare KVL" width="40%">
+
 ---
 
 ## Circuit 2: Parallel Circuit (9 V DC)
