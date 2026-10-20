@@ -21,7 +21,7 @@ In this stage, I designed and implemented a series circuit powered by a 5V DC vo
 - **Series Connection:** I connected a 5V voltage source, two resistors, and an LED in series.
 - **Resistor Selection:** I calculated the resistor values so that the current passing through the LED falls within the range of 5 – 20 mA.
 - **Source File:** The circuit configuration and text data can be found in the [`SC_5VDC.txt`](sources/SC_5VDC.txt) file.
-- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/SC_5VDC_calculations.pdf) file.
+- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/calculations.pdf) file.
 
 ### Calculations and Verifications (KVL)
 To validate the circuit, I carried out the following determinations:
@@ -48,7 +48,7 @@ In this stage, I designed a parallel circuit powered by a 9V DC voltage source c
   - **Branch 2:** Selected R<sub>2</sub> = 466 Ω, resulting in a branch current I<sub>2</sub> ≈ 15 mA.
   - Both currents fall within the required 5 – 20 mA range while carrying different current values.
 - **Source File:** The circuit configuration and text data can be found in the [`PC_9VDC.txt`](sources/PC_9VDC.txt) file.
-- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/SC_5VDC_calculations.pdf) file.
+- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/calculations.pdf) file.
 
 ### Calculations and Verifications (KCL & KVL)
 To validate the circuit, I performed the following determinations:
@@ -81,8 +81,8 @@ In this sub-stage, I analyzed an RC circuit with two identical capacitors connec
 - **Circuit Behavior:** 
   - **Charging Phase:** When the switch is closed, the capacitors charge through the 300 Ω resistor. Each capacitor charges up to 6V, reaching a combined total voltage of 12V.
   - **Discharging Phase:** When the switch is opened, the energy stored in the capacitors discharges through the parallel branch containing the 1k Ω resistor and the LED, causing the LED to light up temporarily until fully discharged.
-- **Source File:** The circuit configuration data can be found in the [`RC_12VDC_series.txt`](sources/RC_12V_series.txt) file.
-- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/SC_5VDC_calculations.pdf) file.
+- **Source File:** The circuit configuration data can be found in the [`RC_12VDC_series.txt`](sources/RC_12VDC_series.txt) file.
+- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/calculations.pdf) file.
 
 #### Calculations and Observations (Series)
 1. **Equivalent Capacitance (C<sub>eq</sub>):** C<sub>eq</sub> = (10 µF · 10 µF) / (10 µF + 10 µF) = 5 µF.
@@ -112,8 +112,8 @@ In this sub-stage, I analyzed an RC circuit with two identical capacitors connec
 - **Circuit Behavior:**
   - **Charging Phase:** Upon closing the switch, both capacitors charge simultaneously through the 300 Ω resistor. Since they are in parallel, each capacitor experiences the full source voltage of 12V.
   - **Discharging Phase:** When opening the switch, the larger equivalent capacitance (20 µF vs 5 µF) allows the circuit to store four times more total charge, keeping the LED illuminated significantly longer during discharge compared to the series configuration.
-- **Source File:** The circuit configuration data can be found in the [`RC_12VDDC_parallel.txt`](sources/RC_12V_parallel.txt) file.
-- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/SC_5VDC_calculations.pdf) file.
+- **Source File:** The circuit configuration data can be found in the [`RC_12VDDC_parallel.txt`](sources/RC_12VDC_parallel.txt) file.
+- **Handwritten Calculations:** The step-by-step mathematical calculations and verification can be found in the [`calculations.pdf`](sources/calculations.pdf) file.
 
 #### Calculations and Observations (Parallel)
 1. **Equivalent Capacitance (C<sub>eq</sub>):** C<sub>eq</sub> = 10 µF + 10 µF = 20 µF.
@@ -137,6 +137,6 @@ For quick access, all source configuration files and handwritten calculations ar
 ### Source Files  + Handwritten Calculations (`/sources`)
 - 📄 [`SC_5VDC.txt`](sources/SC_5VDC.txt) — Falstad circuit data for Series Circuit (5V DC)
 - 📄 [`PC_9VDC.txt`](sources/PC_9VDC.txt) — Falstad circuit data for Parallel Circuit (9V DC)
-- 📄 [`RC_12VDC_series.txt`](sources/RC_12V_series.txt) — Falstad circuit data for RC Series Circuit (12V DC)
-- 📄 [`RC_12VDC_parallel.txt`](sources/RC_12V_parallel.txt) — Falstad circuit data for RC Parallel Circuit (12V DC)
+- 📄 [`RC_12VDC_series.txt`](sources/RC_12VDC_series.txt) — Falstad circuit data for RC Series Circuit (12V DC)
+- 📄 [`RC_12VDC_parallel.txt`](sources/RC_12VDC_parallel.txt) — Falstad circuit data for RC Parallel Circuit (12V DC)
 - 📑 [`calculations.pdf`](sources/calculations.pdf) — KVL and Ohm's Law verifications for Series Circuit
