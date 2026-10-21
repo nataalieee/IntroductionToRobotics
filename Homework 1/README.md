@@ -1,4 +1,4 @@
-# Homework 1 - Basic Electrical Circuits
+# Homework 2 - Basic Electrical Circuits
 **Student:** Pogar Denisa Natalia  
 **Group:** 251  
 **Course:** Embedded Systems  
