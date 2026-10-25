@@ -89,6 +89,14 @@ Check out the full functional demonstration showing the independent heartbeat, s
 * **Development & AI Assistance:** LLMs were utilized during development for explanations, assisting with code and hardware debugging, and structuring clear documentation.
 ---
 ### 📁 Project Repository Files Summary
+
+- [`homework3/`](./homework3) — Complete project root directory containing the PlatformIO source files, configurations, and header files.
+- [`homework3/src/main.cpp`](./homework3/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, state management, and control loops.
+- [`homework3/include/pitches.h`](./homework3/include/pitches.h) — Header file defining note frequency constants used for buzzer sound synthesis.
+- [`homework3/platformio.ini`](./homework3/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
+- [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
+- [`homework3_schita.png`](./homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
+- [`homework3_schita.fz`](./homework3_schita.fz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
 -  [`cirucit_on.png`](./circuit_on.png) — Real picture of the circuit being on.
 -  [`circuit_off.png`](./circuit_off.png) — Real picture of the circuit being off.
 -  [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
