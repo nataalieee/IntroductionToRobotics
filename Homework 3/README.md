@@ -69,6 +69,10 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 Here is the physical breadboard setup alongside the circuit schematic:
 
+| Real Circuit ON | Real Circuit OFF |
+| :---: | :---: |
+| ![Circuit ON](circuit_on.png) | ![Circuit off](circuit_off.png) |
+
 | Circuit Schematic | Hand-drawn Sketch / Wiring Layout |
 | :---: | :---: |
 | ![Circuit Schematic](homework3_schemă.png) | ![Wiring Sketch](homework3_schita.png) |
@@ -85,7 +89,8 @@ Check out the full functional demonstration showing the independent heartbeat, s
 * **Development & AI Assistance:** LLMs were utilized during development for explanations, assisting with code and hardware debugging, and structuring clear documentation.
 ---
 ### 📁 Project Repository Files Summary
-
+-  [`cirucit_on.png`](./circuit_on.png) — Real picture of the circuit being on.
+-  [`circuit_off.png`](./circuit_off.png) — Real picture of the circuit being off.
 -  [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
 -  [`homework3_schita.png`](./homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
 -  [`homework3_schita.fzz`](./homework3_schita.fzz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
