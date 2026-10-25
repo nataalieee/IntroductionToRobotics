@@ -67,8 +67,11 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 ### 📸 Prototype Circuit Photo & Schematic
 
+Here is the physical breadboard setup alongside the circuit schematic:
 
-
+| Circuit Schematic | Hand-drawn Sketch / Wiring Layout |
+| :---: | :---: |
+| ![Circuit Schematic](homework3_schemă.png) | ![Wiring Sketch](homework3_schita.png) |
 ---
 
 ### 🎥 Video Demonstration
@@ -80,19 +83,12 @@ Check out the full functional demonstration showing the independent heartbeat, s
 
 * **Audio Notification Inspiration:** The 10-note high-speed alert melody is inspired by the opening sequence of *"We Wish You a Merry Christmas"*, adapted and simplified into a short notification chime.
 * **Development & AI Assistance:** LLMs were utilized during development for explanations, assisting with code and hardware debugging, and structuring clear documentation.
+---
+### 📁 Project Repository Files Summary
 
-### 📁 Project Repository Files & Structure
-
-For quick navigation, all project files, configuration setups, and hardware assets are organized below:
-
-- 📁 `.vscode/` — VS Code configuration files (`c_cpp_properties.json`, `launch.json`)
-- 📄 `platformio.ini` — PlatformIO project configuration and board environment parameters
-- 📄 `src/main.cpp` — Core application code (heartbeat state machine, PWM fan control, smooth RGB color fading, and melody playback)
-- 📄 `include/pitches.h` — Frequency definitions for musical notes used by the passive buzzer melody
-- 🖼️ `docs/circuit_schematic.png` — Electrical schematic diagram showing GPIO assignments and LED resistor connections
-- 📸 `docs/hardware_assembly.jpg` — Clear photo of the fully assembled breadboard prototype and ESP32 pin connections
-- 🎥 `docs/demo_link.txt` — Link to the video demonstration showing real-time operation and serial debugging
-
+-  [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
+-  [`homework3_schita.png`](./homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
+-  [`homework3_schita.fzz`](./homework3_schita.fzz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
 
 ---
 
