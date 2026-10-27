@@ -71,11 +71,11 @@ Here is the physical breadboard setup alongside the circuit schematic:
 
 | Real Circuit ON | Real Circuit OFF |
 | :---: | :---: |
-| ![Circuit ON](circuit_on.png) | ![Circuit off](circuit_off.png) |
+| ![Circuit ON](img/circuit_on.png) | ![Circuit off](img/circuit_off.png) |
 
 | Circuit Schematic | Hand-drawn Sketch / Wiring Layout |
 | :---: | :---: |
-| ![Circuit Schematic](homework3_schemă.png) | ![Wiring Sketch](homework3_schita.png) |
+| ![Circuit Schematic](img/homework3_schemă.png) | ![Wiring Sketch](img/homework3_schita.png) |
 ---
 
 ### 🎥 Video Demonstration
@@ -94,8 +94,8 @@ Check out the full functional demonstration showing the independent heartbeat, s
 - [`homework3/src/main.cpp`](./homework3/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, state management, and control loops.
 - [`homework3/include/pitches.h`](./homework3/include/pitches.h) — Header file defining note frequency constants used for buzzer sound synthesis.
 - [`homework3/platformio.ini`](./homework3/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
--  [`cirucit_on.png`](./circuit_on.png) — Real picture of the circuit being on.
--  [`circuit_off.png`](./circuit_off.png) — Real picture of the circuit being off.
+-  [`cirucit_on.png`](./img/circuit_on.png) — Real picture of the circuit being on.
+-  [`circuit_off.png`](./img/circuit_off.png) — Real picture of the circuit being off.
 -  [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
 -  [`homework3_schita.png`](./homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
 -  [`homework3_schita.fzz`](./homework3_schita.fzz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
