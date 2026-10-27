@@ -33,7 +33,7 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 | **Passive Buzzer** | GPIO 23 | PWM / Tone | Acoustic warning trigger upon entering High state |
 
 > **Hardware Constraints & Precautions:**
-> * Current-limiting resistors (**100 Ω**) are placed in series with all individual LED channels (External LED + R, G, B pins).
+> * Current-limiting resistors (**100 Ω**) are placed in series with all individual LED channels (External LED + G, B pins), except the red channel, which has a **220Ω** resistor.
 > * The potentiometer outer terminals are tied to **GND** and **3.3V** (never 5V, to prevent damaging the ESP32 ADC pin).
 ---
 
@@ -41,27 +41,29 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 1. **System Heartbeat (`GPIO 2`)**
    * Toggles continuously at a set interval using `millis()`.
-   * Serves as an asynchronous task checker proving the execution loop remains unblocked.
+   * Serves as an asynchronous task checker, proving the execution loop remains unblocked.
 
 2. **Fan Speed Control (`GPIO 18`)**
    * Samples raw 12-bit ADC values (0–4095) from the potentiometer (`GPIO 34`).
    * Maps ADC values to an 8-bit range (0–255) to drive external LED brightness via `analogWrite()`.
 
-3. **RGB Operating Level Indicator (`GPIO 25, 26, 27`)**
+3. **RGB Operating Level Indicator (`GPIO 25, 26, 27`)** 
    * Dynamically fades RGB colors across the 8-bit mapped potentiometer range (0–255) using custom PWM output via `ledcAttach()`:
      * **Lower Range (0–127):** Smooth linear transition from **Blue** `(0, 0, 255)` to **Yellow** `(255, 50, 0)`.
      * **Upper Range (128–255):** Smooth linear transition from **Yellow** `(255, 50, 0)` to **Red** `(255, 0, 0)`.
+   * As a bonus I implemented the fade from blue -> yellow -> red, instead of a sudden change. 
 
-4. **Sound Notifications (`GPIO 23`)**
+4. **Sound Notifications (`GPIO 23`)** 
    * Plays a non-blocking 10-note short melody (`NOTE_D4` through `NOTE_G4`) when entering the high-speed threshold (`mapped_value >= 170`).
    * State flags (`should_play` and `song_played`) ensure the melody plays exactly once per high-speed entry without interrupting execution.
    * Dropping below the high-speed threshold resets the playback index and immediately silences the buzzer using `noTone()`.
+   * As a bonus, I played a short song instead of a single sound notification.
 5. **Non-Blocking Architecture**
    * Completely avoids `delay()` calls in the main application loop.
    * Utilizes periodic state-machine timing checks via `millis()` to allow high-frequency sampling without thread stall.
 
 6. **Serial Monitoring & Telemetry**
-   * Outputs structured debug logs over Serial (`115200 baud`) at regular time intervals reporting ADC values, mapped PWM values, and current speed status.
+   * Outputs structured debug logs over Serial (`115200 baud`) at regular time intervals, reporting ADC values, mapped PWM values, and current speed status.
 
 ---
 
@@ -80,7 +82,9 @@ Here is the physical breadboard setup alongside the circuit schematic:
 
 ### 🎥 Video Demonstration
 
-Check out the full functional demonstration showing the independent heartbeat, smooth PWM fan dimming, RGB state transitions, sound notification, and live serial output:
+Check out the full functional demonstration showing the independent heartbeat, smooth PWM fan dimming, RGB state transitions, sound notification, and live serial output: https://youtu.be/stSny4vLlvQ
+
+[![Proiectul meu](https://img.youtube.com/vi/stSny4vLlvQ/0.jpg)](https://www.youtube.com/watch?v=stSny4vLlvQ)
 
 ---
 ### Credits & Acknowledgments
