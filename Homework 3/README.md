@@ -96,9 +96,9 @@ Check out the full functional demonstration showing the independent heartbeat, s
 - [`homework3/platformio.ini`](./homework3/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
 -  [`cirucit_on.png`](./img/circuit_on.png) — Real picture of the circuit being on.
 -  [`circuit_off.png`](./img/circuit_off.png) — Real picture of the circuit being off.
--  [`homework3_schemă.png`](./homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
--  [`homework3_schita.png`](./homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
--  [`homework3_schita.fzz`](./homework3_schita.fzz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
+-  [`homework3_schemă.png`](./img/homework3_schemă.png) — Circuit schematic diagram showing component connections to the ESP32 GPIO pins.
+-  [`homework3_schita.png`](./img/homework3_schita.png) — Visual breadboard layout diagram illustrating physical component placement and wiring.
+-  [`homework3_schita.fzz`](./img/homework3_schita.fzz) — Fritzing project file for editing or viewing the schematic and breadboard designs.
 
 ---
 
