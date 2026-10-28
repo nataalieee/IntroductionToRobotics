@@ -33,7 +33,7 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 | **Passive Buzzer** | GPIO 23 | PWM / Tone | Acoustic warning trigger upon entering High state |
 
 > **Hardware Constraints & Precautions:**
-> * Current-limiting resistors (**100 Ω**) are placed in series with all individual LED channels (External LED + G, B pins), except the red channel, which has a **220Ω** resistor.
+> * Current-limiting resistors (**100 Ω**) are placed in series with all individual LED channels (External LED + G, B pins), except the red channel, which has a **200Ω** resistor.
 > * The potentiometer outer terminals are tied to **GND** and **3.3V** (never 5V, to prevent damaging the ESP32 ADC pin).
 ---
 
