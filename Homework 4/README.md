@@ -1,9 +1,8 @@
 # Homework 4 - Smart Lamp Control
 
 **Student:** Pogar Denisa Natalia  
-**Group:** 251 
+**Group:** 251  
 **Course:** Embedded Systems  
-
 ---
 
 ### 📑 Homework description
