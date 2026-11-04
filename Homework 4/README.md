@@ -63,12 +63,12 @@ The system allows concurrent execution of:
 
 ---
 
-### 📸 Prototype Circuit Photo & Schematic
+### 📸 Prototype Circuit Photo
 
 Here is the physical breadboard setup:
 
 | Real Circuit | Printscreen from the serial monitor |
-| :---: | |
+| :---: | :---: |
 | ![Circuit](circuit_photo.png) | ![Debugging](serial_monitor.png)|
 
 ---
