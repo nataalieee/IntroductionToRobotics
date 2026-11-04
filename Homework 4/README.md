@@ -3,6 +3,7 @@
 **Student:** Pogar Denisa Natalia  
 **Group:** 251  
 **Course:** Embedded Systems  
+
 ---
 
 ### 📑 Homework description
@@ -18,8 +19,6 @@ The system allows concurrent execution of:
 ---
 
 ### 🛠️ Hardware Setup & Schematics
-
-All components are integrated on a single breadboard prototype driven by an ESP32.
 
 | Component | ESP32 GPIO | Mode / Signal Type | Description / Notes |
 | :--- | :--- | :--- | :--- |
@@ -37,7 +36,8 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 1. **Operating Modes (`GPIO 18`)**
    * The lamp cycles through 4 states on every confirmed short press: **OFF -> DIM (~25% PWM) -> FULL (100% PWM) -> BLINK -> OFF**.
-   * Output is controlled via PWM to accurately set brightness levels.
+   * Output is controlled via PWM to set brightness levels.
+   * The short press effect comes immediately after the button is released.
 
 2. **System Heartbeat (`GPIO 2`)**
    * Toggles continuously every 500 ms using `millis()`.
@@ -49,7 +49,7 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 4. **Advanced Button Interactions (`GPIO 21`)**
    * **Short Press:** Evaluated upon a stable, debounced button release. Advances the lamp to the next operating mode.
-   * **Long Press:** If the button is held for **>= 1000 ms**, the lamp immediately switches to the OFF mode. Releasing the button after a long press is safely ignored and does not advance the mode again.
+   * **Long Press:** If the button is held for more than **1000ms**, the lamp immediately switches to the OFF mode. Releasing the button after a long press is safely ignored and does not advance the mode again.
 
 5. **Interrupt-Assisted Debouncing**
    * A lightweight hardware ISR is attached to `GPIO 21` on a `FALLING` edge. 
@@ -65,20 +65,20 @@ All components are integrated on a single breadboard prototype driven by an ESP3
 
 ### 📸 Prototype Circuit Photo & Schematic
 
-Here is the physical breadboard setup alongside the circuit schematic:
+Here is the physical breadboard setup:
 
-| Real Circuit ON | 
-| :---: |
-| ![Circuit](circuit.png) |
+| Real Circuit | Printscreen from the serial monitor |
+| :---: | |
+| ![Circuit](circuit_photo.png) | ![Debugging](serial_monitor.png)|
 
 ---
 
 ### 🎥 Video Demonstration
 
-Check out the full functional demonstration showing the independent heartbeat, PWM dimming, blink mode, short/long press detection, and live serial output: 
+Check out the full functional demonstration showing the independent heartbeat, PWM dimming, blink mode, short/long press detection, and live serial output: https://youtu.be/73bDT8O_3Gg
 
 
-[![Project Video]()]()
+[![Project Video](https://img.youtube.com/vi/73bDT8O_3Gg/0.jpg)](https://www.youtube.com/watch?v=73bDT8O_3Gg)
 
 ---
 ### Credits & Acknowledgments
@@ -89,7 +89,8 @@ Check out the full functional demonstration showing the independent heartbeat, P
 ### 📁 Project Repository Files Summary
 
 - [`homework4/`](./homework4) — Complete project root directory containing the PlatformIO source files and configurations.
-- [`homework/src/main.cpp`](./homework/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, ISR handling, state management, and control loops.
-- [`homework/platformio.ini`](./homework/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
+- [`homework/src/main.cpp`](./homework4/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, ISR handling, state management, and control loops.
+- [`homework/platformio.ini`](./homework4/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
 -  [`circuit_photo.png`](./circuit_photo.png) — Real picture of the assembled circuit.
+-  [`serial_monitor.png`](./serial_monitor.png) — Print screen from the serial monitor. 
 
