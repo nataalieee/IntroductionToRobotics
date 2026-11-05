@@ -63,13 +63,21 @@ The system allows concurrent execution of:
 
 ---
 
-### 📸 Prototype Circuit Photo
+### 📸 Prototype Circuit Photo & Schematic
 
 Here is the physical breadboard setup:
 
-| Real Circuit | Printscreen from the serial monitor |
+| Real Circuit | Schematic |
 | :---: | :---: |
-| ![Circuit](circuit_photo.png) | ![Debugging](serial_monitor.png)|
+| <img src="circuit_photo.png" width="70%" /> | <img src="circuit_schema.png" width="100%" /> |
+
+
+
+### Serial Monitor Printscreen
+|Printscreen from the serial monitor|
+| :---: |
+| <img src="serial_monitor.png" width="50%" /> |
+
 
 ---
 
@@ -84,13 +92,15 @@ Check out the full functional demonstration showing the independent heartbeat, P
 ### Credits & Acknowledgments
 
 - **Development & AI Assistance:** LLMs were utilized during development for explanations, assisting with interrupt debugging, and structuring clear documentation.
+- **Circuit schematic:** Credits to teacher Dumitriu for the Fritzing circuit's schematic. 
 
 ---
 ### 📁 Project Repository Files Summary
 
 - [`homework4/`](./homework4) — Complete project root directory containing the PlatformIO source files and configurations.
-- [`homework/src/main.cpp`](./homework4/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, ISR handling, state management, and control loops.
-- [`homework/platformio.ini`](./homework4/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
+- [`homework4/src/main.cpp`](./homework4/src/main.cpp) — Main C++ source code file executing the ESP32 hardware logic, ISR handling, state management, and control loops.
+- [`homework4/platformio.ini`](./homework4/platformio.ini) — PlatformIO configuration file defining board parameters, framework settings, and serial monitor baud rates.
 -  [`circuit_photo.png`](./circuit_photo.png) — Real picture of the assembled circuit.
+-  [`circuit_schema.png`](./circuit_schema.png) — Fritzing schematic for circuit.
 -  [`serial_monitor.png`](./serial_monitor.png) — Print screen from the serial monitor. 
 
