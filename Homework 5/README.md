@@ -1,4 +1,4 @@
-# Homework 5 - Stop the Counter
+# Homework 5 - Stop the Counter!
 
 **Student:** Pogar Denisa Natalia  
 **Group:** 251  
