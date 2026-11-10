@@ -117,9 +117,9 @@ The project utilizes the following components:
 
 ### 🎥 Video Demonstration
 
-Check out the full functional demonstration showing target selection, countdown execution, stopping reaction precision, leading-zero suppression, high score persistent saving/reset, sound effects, and live serial output: 
+Check out the full functional demonstration showing target selection, countdown execution, stopping reaction precision, leading-zero suppression, high score persistent saving/reset, sound effects, and live serial output: https://www.youtube.com/watch?v=wVDkKlTKn3w
 
-[![Project Video](https://img.youtube.com/vi/xxxxxxx/0.jpg)](https://www.youtube.com/watch?v=xxxxxxxx)
+[![Project Video](https://img.youtube.com/vi/wVDkKlTKn3w/0.jpg)](https://www.youtube.com/watch?v=wVDkKlTKn3w)
 
 ---
 
