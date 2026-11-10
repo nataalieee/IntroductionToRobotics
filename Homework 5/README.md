@@ -105,8 +105,9 @@ The project utilizes the following components:
 | :---: | :---: |
 | ![Circuit Photo 1](circuit_photo.png) | ![Circuit Photo 2](circuit_photo2.png) |
 
-**Circuit Schematic**
-![Circuit Schematic](circuit_schema.png)
+### Circuit Schematic
+
+<img src="circuit_schema.png" width="60%" alt="Circuit's schematics">
 
 ### Serial Monitor Output
 
