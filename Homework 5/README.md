@@ -21,7 +21,9 @@ The project utilizes the following components:
 - **Analog Joystick** 
 - **Passive Buzzer** (for sound effects)
 - **Push Button** (for resetting the high score)
-- **Resistors & Jumper Wires** 
+- **Non-polarized capacitor** 
+- **Resistors & Jumper Wires**
+
 
 > **Hardware Constraints & Precautions:**
 > * Current-limiting resistors (**1 kΩ**) are placed in series with each of the 4-digit 7-segment display segment lines, and a **220 Ω** resistor is placed in series with the buzzer.
