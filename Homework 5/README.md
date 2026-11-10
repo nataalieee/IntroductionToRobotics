@@ -131,9 +131,8 @@ Check out the full functional demonstration showing target selection, countdown 
 ### 📁 Project Repository Files Summary
 - [`Homework5/`](./Homework5) — Main PlatformIO project folder containing the workspace.
 - [`Homework5/src/main.cpp`](./Homework5/src/main.cpp) — Core game logic, state machine, and display multiplexing.
-- [`Homework5/src/buzzer.cpp`](./Homework5/src/buzzer.cpp) & [`buzzer.h`](./Homework5/src/buzzer.h) — Non-blocking audio playback and melody definitions.
+- [`Homework5/src/buzzer.cpp`](./Homework5/src/buzzer.cpp) & [`buzzer.h`](./Homework5/include/buzzer.h) — Non-blocking audio playback and melody definitions.
 - [`Homework5/platformio.ini`](./Homework5/platformio.ini) — PlatformIO configuration file.
 - [`img/`](./img) — Directory containing additional zoomed-in and side-angle photos of the assembled circuit and components.
 - [`circuit_photo.png`](./circuit_photo.png) & [`circuit_photo2.png`](./circuit_photo2.png) — Standard prototype circuit photos.
 - [`circuit_schema.png`](./circuit_schema.png) — Complete wiring schematic.
-- [`README.md`](./README.md) — This documentation file.
