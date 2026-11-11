@@ -6,12 +6,12 @@
 Preferences preferences;
 uint32_t error_min = 5001;
 const uint8_t buttonPin = 19;
-bool buttonEvent=false;
-bool score_reseted=false;
-unsigned int debounceDelay=30;
-unsigned int lastDebounceTime=0;
+bool buttonEvent = false;
+bool score_reseted = false;
+unsigned int debounceDelay = 30;
+unsigned int lastDebounceTime = 0;
 unsigned int last_score_updated_time=0;
-
+ 
 // joystick
 const uint8_t joystickXPin = 34;
 const uint8_t joystickYPin = 35;
@@ -191,7 +191,7 @@ void setDisplayNumber(uint16_t number)
     displayBuffer[i] = byteEncodings[digit];
     number /= 10;
   }
-  // completely turn off the first digits if they are 0 (eg: 0029) 
+  // completely turn off the first digits if they are 0 (eg: 0029)
   if (nr_cifre < displayCount)
   {
     for (int i = 0; i < displayCount - nr_cifre; i++)
@@ -281,8 +281,9 @@ void madeSetup(unsigned long now)
 
 void updateTimer(unsigned long now)
 {
-  if (!timer_running || game_stopped) return;
-   
+  if (!timer_running || game_stopped)
+    return;
+
   if (now - prev_digits_time >= between_digits_delay)
   {
     setDisplayNumber(to_show_number);
@@ -342,16 +343,17 @@ void updateResultDisplay(unsigned long now)
   if (!game_stopped || !result_melody_played)
     return;
 
-  // waiting 500 ms after the game stopped
+  // waiting 1000 ms after the game stopped
   if (!showResult)
   {
-    if (now - stopped_sec >= 500)
+    if (now - stopped_sec >= 1000)
     {
       showResult = true;
       resultVisible = true;
       lastBlinkTime = now;
     }
-    else return;
+    else
+      return;
   }
 
   // changing the blincking state
@@ -375,92 +377,95 @@ void updateButton(unsigned long currentTime)
 {
   if (buttonEvent)
   {
-    buttonEvent = false; 
-  
-    if (currentTime - lastDebounceTime > debounceDelay && digitalRead(buttonPin)== LOW)
+    buttonEvent = false;
+
+    if (currentTime - lastDebounceTime > debounceDelay)
     {
-      error_min=5001;
-      score_reseted=true;
-      lastDebounceTime = currentTime;
+      if (digitalRead(buttonPin) == LOW)
+      {
+        error_min = 5001;
+        score_reseted = true;
+      }
     }
+    lastDebounceTime = currentTime;
   }
 
-  if(currentTime - last_score_updated_time > debounceDelay){
-    if(score_reseted){
-      score_reseted=false;
+  if (currentTime - last_score_updated_time > debounceDelay)
+  {
+    if (score_reseted)
+    {
+      score_reseted = false;
       preferences.putUInt("best", error_min);
       Serial.print("The global record was reseted. Minimal error: 5000");
       Serial.println();
+
+      last_score_updated_time = currentTime;
     }
-    last_score_updated_time=currentTime;
   }
 }
-
 void setup()
 {
-    Serial.begin(115200);
-    analogReadResolution(12);
-    initBuzzer();
-    // shift register
-    pinMode(dataPin, OUTPUT);
-    pinMode(clockPin, OUTPUT);
-    pinMode(latchPin, OUTPUT);
+  Serial.begin(115200);
+  analogReadResolution(12);
+  initBuzzer();
+  // shift register
+  pinMode(dataPin, OUTPUT);
+  pinMode(clockPin, OUTPUT);
+  pinMode(latchPin, OUTPUT);
 
-    digitalWrite(dataPin, LOW);
-    digitalWrite(clockPin, LOW);
-    digitalWrite(latchPin, LOW);
+  digitalWrite(dataPin, LOW);
+  digitalWrite(clockPin, LOW);
+  digitalWrite(latchPin, LOW);
 
-    // Initially disable all four digits
-    for (uint8_t i = 0; i < displayCount; i++)
-    {
-        pinMode(displayDigits[i], OUTPUT);
-        digitalWrite(displayDigits[i], DIGIT_OFF);
-    }
+  // Initially disable all four digits
+  for (uint8_t i = 0; i < displayCount; i++)
+  {
+    pinMode(displayDigits[i], OUTPUT);
+    digitalWrite(displayDigits[i], DIGIT_OFF);
+  }
 
-    // Initially turn off all segments
-    writeReg(0b00000000);
+  // Initially turn off all segments
+  writeReg(0b00000000);
 
-    // joystick
-    pinMode(joystickBPin, INPUT_PULLUP);
+  // joystick
+  pinMode(joystickBPin, INPUT_PULLUP);
 
-    attachInterrupt(
-        digitalPinToInterrupt(joystickBPin),
-        joystickISR,
-        FALLING
-    );
+  attachInterrupt(
+      digitalPinToInterrupt(joystickBPin),
+      joystickISR,
+      FALLING);
 
-    // generate first target number
-    target_number = random(0, 4500);
-    target_number = (target_number / 5) * 5;
+  // generate first target number
+  target_number = random(0, 4500);
+  target_number = (target_number / 5) * 5;
 
-    //record
-    preferences.begin("record", false);
-    pinMode(buttonPin, INPUT_PULLUP);
-    attachInterrupt(
-        digitalPinToInterrupt(buttonPin),
-        handleButtonInterrupt,
-        FALLING
-    );
-    // UNCOMMENT TO RESET RECORD
-    // preferences.putUInt("best", 5001);
+  // record
+  preferences.begin("record", false);
+  pinMode(buttonPin, INPUT_PULLUP);
+  attachInterrupt(
+      digitalPinToInterrupt(buttonPin),
+      handleButtonInterrupt,
+      FALLING);
 
-    error_min = preferences.getUInt("best", 5001);
+  // UNCOMMENT TO RESET RECORD
+  // preferences.putUInt("best", 5001);
 
-    if (error_min == 5001)
-    {
-        Serial.println("No record yet!");
-        Serial.println();
-    }
-    else
-    {
-        Serial.print("Current record: ");
-        Serial.println(error_min);
-        Serial.println();
-    }
-    //start the song
-    startMelody(STARTING, 0);
+  error_min = preferences.getUInt("best", 5001);
+
+  if (error_min == 5001)
+  {
+    Serial.println("No record yet!");
+    Serial.println();
+  }
+  else
+  {
+    Serial.print("Current record: ");
+    Serial.println(error_min);
+    Serial.println();
+  }
+  // start the song
+  startMelody(STARTING, 0);
 }
-
 
 void loop()
 {
