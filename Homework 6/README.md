@@ -120,15 +120,15 @@ The control state machine coordinates five distinct operating states (`elevatorS
 
 | Circuit Photo 1 | Circuit Photo 2 |
 | :---: | :---: |
-| ![Circuit Photo 1](circuit_poza.png)[cite: 1] | ![Circuit Photo 2](circuit_poza2.png)[cite: 1] |
+| ![Circuit Photo 1](circuit_poza.png) | ![Circuit Photo 2](circuit_poza2.png) |
 
 ### Circuit Schematic
 
-<img src="circuit_schema.png" width="60%" alt="Circuit Schematic">[cite: 1]
+<img src="circuit_schema.png" width="60%" alt="Circuit Schematic">
 
 ### Serial Monitor Output
 
-<img src="serial_monitor_hm6.png" width="60%" alt="Serial Monitor Logs">[cite: 1]
+<img src="serial_monitor_hm6.png" width="60%" alt="Serial Monitor Logs">
 
 ---
 
