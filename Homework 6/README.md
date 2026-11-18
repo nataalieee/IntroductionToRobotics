@@ -134,7 +134,9 @@ The control state machine coordinates five distinct operating states (`elevatorS
 
 ### 🎥 Video Demonstration
 
-Check out the full functional demonstration showing startup at Floor 1, floor requests registered both while idle and in transit, sequential 7-segment floor updates, pending request LEDs, movement LED blinking, RGB state indicators, buzzer notifications, and ESP-IDF serial logs: 
+Check out the full functional demonstration showing startup at Floor 1, floor requests registered both while idle and in transit, sequential 7-segment floor updates, pending request LEDs, movement LED blinking, RGB state indicators, buzzer notifications, and ESP-IDF serial logs: https://www.youtube.com/watch?v=osnTQ_7j45M
+
+[![Project Video](https://img.youtube.com/vi/osnTQ_7j45M/0.jpg)](https://www.youtube.com/watch?v=osnTQ_7j45M)
 
 ---
 
