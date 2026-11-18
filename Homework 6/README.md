@@ -150,6 +150,7 @@ Check out the full functional demonstration showing startup at Floor 1, floor re
 - [`Homework6/`](./Homework6) — Main PlatformIO / ESP-IDF project folder containing the workspace and `platformio.ini`.
 - [`Homework6/src/main.cpp`](./Homework6/src/main.cpp) — Core elevator state machine, 74HC595 shift-register driver, and FreeRTOS multicore tasks[cite: 1].
 - [`Homework6/include/config.h`](./Homework6/include/config.h) — GPIO, LEDC PWM timer/channel definitions, and hardware initialization.
+- [`Homework6/platformio.ini`](./Homework6/platformio.ini) — PlatformIO configuration file.
 - [`img/`](./img) — Directory containing additional zoomed-in and side-angle photos of the assembled circuit.
 - [`circuit_poza.png`](./circuit_poza.png) & [`circuit_poza2.png`](./circuit_poza2.png) — Circuit photos.
 - [`circuit_schema.png`](./circuit_schema.png) — Complete wiring schematic.
