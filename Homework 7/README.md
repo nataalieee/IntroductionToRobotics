@@ -133,9 +133,9 @@ The entire system operates on a breadboard circuit integrating the following com
 
 ### 🎥 Video Demonstration
 
-Check out the full functional demonstration showing startup, idle cat animations, LDR dark/light tasks, ultrasonic distance petting, IMU shake detection, the tilt-controlled "I'm hungry!" mini-game, PWM melodies, NVS high-score persistence, and GAME OVER / restart flow: https://www.youtube.com/watch?v=PLACEHOLDER
+Check out the full functional demonstration showing startup, idle cat animations, LDR dark/light tasks, ultrasonic distance petting, IMU shake detection, the tilt-controlled "I'm hungry!" mini-game, PWM melodies, NVS high-score persistence, and GAME OVER / restart flow: https://www.youtube.com/watch?v=SVUx0bHDEPA
 
-[![Project Video](https://img.youtube.com/vi/PLACEHOLDER/0.jpg)](https://www.youtube.com/watch?v=PLACEHOLDER)
+[![Project Video](https://img.youtube.com/vi/SVUx0bHDEPA/0.jpg)](https://www.youtube.com/watch?v=SVUx0bHDEPA)
 
 ---
 
