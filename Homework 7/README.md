@@ -3,7 +3,7 @@
 
 **Student:** Pogar Denisa Natalia  
 **Group:** 251  
-**Course:** Embedded Systems / Introduction to Robotics  
+**Course:** Embedded Systems 
 
 ---
 
